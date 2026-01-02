@@ -1,0 +1,35 @@
+.footer {
+  text-align: center;
+  margin: auto;
+  max-width: 80%;
+  border-top: 1px solid #989898;
+  padding: 15px 0;
+  font-size: 15px;
+}
+
+/* Tablets (<= 1024px) */
+@media (max-width: 1024px) {
+  .footer {
+    max-width: 90%;
+    padding: 14px 0;
+    font-size: 14px;
+  }
+}
+
+/* Mobiles (<= 768px) */
+@media (max-width: 768px) {
+  .footer {
+    max-width: 95%;
+    padding: 12px 0;
+    font-size: 13px;
+  }
+}
+
+/* Small mobiles (<= 480px) */
+@media (max-width: 480px) {
+  .footer {
+    max-width: 100%;
+    padding: 10px 0;
+    font-size: 12px;
+  }
+}

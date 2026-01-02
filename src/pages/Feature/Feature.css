@@ -1,0 +1,87 @@
+.feature {
+  max-width: 1100px;
+  margin: 80px auto 60px;
+  padding: 0 16px 40px;
+  color: #ffffff;
+}
+
+/* Hero section */
+.feature-hero {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.feature-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.feature-hero p {
+  font-size: 14px;
+  color: #cbd5f5;
+}
+
+/* Feature cards grid */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.feature-card {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 16px;
+  padding: 18px 20px 20px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 40px rgba(37, 99, 235, 0.6);
+  border-color: rgba(59, 130, 246, 0.9);
+}
+
+.feature-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.feature-card-header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Badge */
+.feature-badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: rgba(59, 130, 246, 0.18);
+  color: #93c5fd;
+}
+
+/* Description */
+.feature-desc {
+  font-size: 14px;
+  color: #e5e7eb;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .feature-hero h1 {
+    font-size: 26px;
+  }
+
+  .feature-card {
+    padding: 16px;
+  }
+}

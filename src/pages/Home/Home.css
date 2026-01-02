@@ -1,0 +1,166 @@
+.home {
+  /* fixed: use space, not comma */
+  padding: 0 10px;
+  padding-bottom: 100px;
+}
+
+.hero {
+  max-width: 600px;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+}
+
+/* fixed: use clamp for responsive font-size instead of comma */
+.hero h1 {
+  font-size: clamp(28px, 4vw, 36px);
+}
+
+.hero p {
+  width: 75%;
+  color: #e3e3e3;
+  line-height: 1.5;
+}
+
+.hero form {
+  padding: 8px;
+  width: 80%;
+  background-color: white;
+  border-radius: 5px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero form input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  flex: 1;
+  padding: 10px;
+}
+
+.hero form button {
+  padding: 10px 30px;
+  border: none;
+  background-color: #0080ff;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.crypto-table {
+  max-width: 800px;
+  margin: auto;
+  border-radius: 15px;
+  background: linear-gradient(
+    rgba(84, 3, 255, 0.15),
+    rgba(105, 2, 153, 0.15)
+  );
+}
+
+.table-layout {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1fr 1fr 1.5fr;
+  padding: 15px 20px;
+  align-items: center;
+  border-bottom: 1px solid #3c3c3c;
+}
+
+.market-cap {
+  text-align: right;
+}
+
+/* ========================= */
+/*   RESPONSIVE MEDIA QUERIES */
+/* ========================= */
+
+/* Tablets (<= 1024px) */
+@media (max-width: 1024px) {
+  .hero {
+    margin: 60px auto;
+  }
+
+  .hero form {
+    width: 90%;
+  }
+
+  .crypto-table {
+    max-width: 90%;
+  }
+}
+
+/* Mobiles (<= 768px) */
+@media (max-width: 768px) {
+  .home {
+    padding: 0 8px;
+    padding-bottom: 60px;
+  }
+
+  .hero {
+    margin: 40px auto;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(24px, 6vw, 32px);
+  }
+
+  .hero p {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .hero form {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    font-size: 16px;
+  }
+
+  .hero form button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .crypto-table {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+
+  .table-layout {
+    grid-template-columns: 0.5fr 2fr 1fr;
+    column-gap: 8px;
+  }
+
+  .table-layout p:nth-child(4),
+  .table-layout .market-cap {
+    display: none; 
+  }
+}
+
+/* Small mobiles (<= 480px) */
+@media (max-width: 480px) {
+  .hero {
+    margin: 30px auto;
+  }
+
+  .hero h1 {
+    font-size: clamp(22px, 7vw, 28px);
+  }
+
+  .hero p {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .table-layout {
+    padding: 10px 12px;
+  }
+}
